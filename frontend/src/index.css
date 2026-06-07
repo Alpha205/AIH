@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary-50: 238 242 255;
+  --color-primary-100: 224 231 255;
+  --color-primary-200: 199 210 254;
+  --color-primary-300: 165 180 252;
+  --color-primary-400: 129 140 248;
+  --color-primary-500: 99 102 241;
+  --color-primary-600: 79 70 229;
+  --color-primary-700: 67 56 202;
+  --color-primary-800: 55 48 163;
+  --color-primary-900: 49 46 129;
+}
+
+/* Dark mode */
+.dark {
+  --color-bg: 17 24 39;
+  --color-surface: 31 41 55;
+  --color-border: 55 65 81;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+body.dark {
+  background-color: rgb(17 24 39);
+  color: rgb(243 244 246);
+}
+
+body.dark .bg-white {
+  background-color: rgb(31 41 55) !important;
+}
+
+body.dark .bg-gray-50 {
+  background-color: rgb(17 24 39) !important;
+}
+
+body.dark .border-gray-200,
+body.dark .border-gray-100 {
+  border-color: rgb(55 65 81) !important;
+}
+
+body.dark .text-gray-900 {
+  color: rgb(243 244 246) !important;
+}
+
+body.dark .text-gray-700,
+body.dark .text-gray-600 {
+  color: rgb(209 213 219) !important;
+}
+
+body.dark .text-gray-500 {
+  color: rgb(156 163 175) !important;
+}
+
+body.dark .text-gray-400 {
+  color: rgb(107 114 128) !important;
+}
+
+body.dark .bg-gray-100 {
+  background-color: rgb(55 65 81) !important;
+}
+
+body.dark .hover\:bg-gray-50:hover {
+  background-color: rgb(55 65 81) !important;
+}
+
+body.dark .hover\:bg-gray-100:hover {
+  background-color: rgb(75 85 99) !important;
+}
+
+body.dark .border-gray-300 {
+  border-color: rgb(75 85 99) !important;
+}
+
+body.dark input,
+body.dark select,
+body.dark textarea {
+  background-color: rgb(55 65 81) !important;
+  border-color: rgb(75 85 99) !important;
+  color: rgb(243 244 246) !important;
+}
+

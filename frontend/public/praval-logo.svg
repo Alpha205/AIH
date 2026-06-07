@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" fill="none">
+  <!-- Praval hexagonal logo mark -->
+  <g transform="translate(5, 5)">
+    <!-- Top hexagon -->
+    <path d="M20 0 L35 8 L35 24 L20 32 L5 24 L5 8 Z" fill="#E63B2E"/>
+    <!-- Bottom left hexagon -->
+    <path d="M8 20 L23 28 L23 44 L8 52 L-7 44 L-7 28 Z" fill="#C62D22"/>
+    <!-- Bottom right hexagon -->
+    <path d="M32 20 L47 28 L47 44 L32 52 L17 44 L17 28 Z" fill="#C62D22"/>
+    <!-- Inner arrow/chevron shapes -->
+    <path d="M20 10 L28 15 L20 26 L12 15 Z" fill="#1a2744" opacity="0.8"/>
+    <path d="M14 28 L22 33 L14 44 L6 33 Z" fill="#1a2744" opacity="0.6"/>
+    <path d="M26 28 L34 33 L26 44 L18 33 Z" fill="#1a2744" opacity="0.6"/>
+  </g>
+  <!-- PRAVAL text -->
+  <text x="62" y="42" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="bold" font-style="italic" fill="white" letter-spacing="2">PRAVAL</text>
+</svg>

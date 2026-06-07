@@ -90,7 +90,7 @@ function Layout() {
   const isAdmin = user?.role === 'admin'
   // Only the original super admin (email: admin@pravaltech.com) can access extensions
   const isSuperAdmin = isAdmin && user?.email === 'admin@pravaltech.com'
-
+console.log(isSuperAdmin);
   const navItems = [
     { to: '/', icon: LayoutDashboard, label: 'Dashboard', badge: 0, visible: true },
     { to: '/worklogs', icon: Activity, label: 'Worklogs', badge: 0, visible: !isAdmin },
